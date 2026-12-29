@@ -96,7 +96,7 @@ msgid "Error checking version: %s"
 msgstr "Error al comprobar la versión: %s"
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
@@ -159,7 +159,7 @@ msgid "Remove all S.T.V.C.L. Favorite Bouquet ?"
 msgstr "Retire todos los S.T.V.C.L. ¿Ramo favorito?"
 
 msgid "Save"
-msgstr "Ahorrar"
+msgstr "Guardar"
 
 msgid "Search"
 msgstr "Buscar"

@@ -24,7 +24,7 @@ msgid "All cache fold are empty!"
 msgstr "Tous les dossiers de cache sont vides !"
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "Check in your Config Plugin - Path Movie"
 msgstr "Vérifiez votre plugin de configuration - Path Movie"
@@ -96,7 +96,7 @@ msgid "Error checking version: %s"
 msgstr "Erreur lors de la vérification de la version : %s"
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "Exteplayer3(5002)"
 msgstr "Extplayer3 (5002)"
@@ -159,7 +159,7 @@ msgid "Remove all S.T.V.C.L. Favorite Bouquet ?"
 msgstr "Supprimez tous les fichiers S.T.V.C.L. Bouquet préféré ?"
 
 msgid "Save"
-msgstr "Sauvegarder"
+msgstr "Enregistrer"
 
 msgid "Search"
 msgstr "Recherche"

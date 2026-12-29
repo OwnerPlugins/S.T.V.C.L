@@ -68,7 +68,7 @@ msgid "Do you want to Convert Bouquet IPTV?"
 msgstr "ଆପଣ ବୁକେଟ୍ IPTV କୁ ରୂପାନ୍ତର କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ଆପଣ ବର୍ତ୍ତମାନ ଅଦ୍ୟତନ (% s) ସଂସ୍ଥାପନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
+msgstr "ଆପଣ ବର୍ତ୍ତମାନ ଅଦ୍ୟତନ (%s) ସଂସ୍ଥାପନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
 
 msgid "Download Failed!!!"
 msgstr "ଡାଉନଲୋଡ୍ ବିଫଳ !!!"
@@ -89,10 +89,10 @@ msgid "Enter pin code"
 msgstr "ପିନ୍ କୋଡ୍ ପ୍ରବେଶ କରନ୍ତୁ |"
 
 msgid "Error checking developer version: %s"
-msgstr "ବିକାଶକାରୀ ସଂସ୍କରଣ ଯାଞ୍ଚ କରିବାରେ ତ୍ରୁଟି:% s |"
+msgstr "ବିକାଶକାରୀ ସଂସ୍କରଣ ଯାଞ୍ଚ କରିବାରେ ତ୍ରୁଟି:%s |"
 
 msgid "Error checking version: %s"
-msgstr "ସଂସ୍କରଣ ଯାଞ୍ଚରେ ତ୍ରୁଟି:% s"
+msgstr "ସଂସ୍କରଣ ଯାଞ୍ଚରେ ତ୍ରୁଟି:%s"
 
 msgid "Exit"
 msgstr "ପ୍ରସ୍ଥାନ"
@@ -110,7 +110,7 @@ msgid "Folder Cache for Thumbpics:"
 msgstr "ଥମ୍ବପିକ୍ସ ପାଇଁ ଫୋଲ୍ଡର କ୍ୟାଚ୍:"
 
 msgid "Folder path %s"
-msgstr "ଫୋଲ୍ଡର ପଥ% s"
+msgstr "ଫୋଲ୍ଡର ପଥ%s"
 
 msgid "Folder path containing the .m3u files"
 msgstr ".M3u ଫାଇଲଗୁଡ଼ିକୁ ଧାରଣ କରିଥିବା ଫୋଲ୍ଡର ପଥ"
@@ -170,7 +170,7 @@ msgid "Select the Bouquet and press OK to add"
 msgstr "ପୁଷ୍ପ ଚୟନ କରନ୍ତୁ ଏବଂ ଯୋଡିବାକୁ ଓକେ ଦବାନ୍ତୁ |"
 
 msgid "Service Reference used %s"
-msgstr "ସେବା ସନ୍ଦର୍ଭ% s ବ୍ୟବହୃତ ହୋଇଛି |"
+msgstr "ସେବା ସନ୍ଦର୍ଭ%s ବ୍ୟବହୃତ ହୋଇଛି |"
 
 msgid "ServiceMp3(4097)"
 msgstr "ServiceMp3 (4097)"

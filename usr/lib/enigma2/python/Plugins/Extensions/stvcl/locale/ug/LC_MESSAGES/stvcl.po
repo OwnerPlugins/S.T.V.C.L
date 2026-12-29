@@ -68,7 +68,7 @@ msgid "Do you want to Convert Bouquet IPTV?"
 msgstr "گۈل IPTV نى ئايلاندۇرماقچىمۇ؟"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ھازىر يېڭىلاش (% s) نى قاچىلىماقچىمۇ؟"
+msgstr "ھازىر يېڭىلاش (%s) نى قاچىلىماقچىمۇ؟"
 
 msgid "Download Failed!!!"
 msgstr "چۈشۈرۈش مەغلۇب بولدى !!!"
@@ -89,10 +89,10 @@ msgid "Enter pin code"
 msgstr "PIN كودىنى كىرگۈزۈڭ"
 
 msgid "Error checking developer version: %s"
-msgstr "ئاچقۇچىلار نەشرىنى تەكشۈرۈشتە خاتالىق:% s"
+msgstr "ئاچقۇچىلار نەشرىنى تەكشۈرۈشتە خاتالىق:%s"
 
 msgid "Error checking version: %s"
-msgstr "تەكشۈرۈش خاتالىقى:% s"
+msgstr "تەكشۈرۈش خاتالىقى:%s"
 
 msgid "Exit"
 msgstr "چىقىش"
@@ -110,7 +110,7 @@ msgid "Folder Cache for Thumbpics:"
 msgstr "كىچىك رەسىملەر ئۈچۈن ھۆججەت قىسقۇچ:"
 
 msgid "Folder path %s"
-msgstr "ھۆججەت قىسقۇچ% s"
+msgstr "ھۆججەت قىسقۇچ%s"
 
 msgid "Folder path containing the .m3u files"
 msgstr ".M3u ھۆججىتىنى ئۆز ئىچىگە ئالغان ھۆججەت قىسقۇچ يولى"
@@ -170,7 +170,7 @@ msgid "Select the Bouquet and press OK to add"
 msgstr "Bouquet نى تاللاڭ ۋە قوشۇش ئۈچۈن OK نى بېسىڭ"
 
 msgid "Service Reference used %s"
-msgstr "مۇلازىمەت پايدىلىنىش قىممىتى% s"
+msgstr "مۇلازىمەت پايدىلىنىش قىممىتى%s"
 
 msgid "ServiceMp3(4097)"
 msgstr "ServiceMp3 (4097)"

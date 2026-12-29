@@ -68,7 +68,7 @@ msgid "Do you want to Convert Bouquet IPTV?"
 msgstr "Букет IPTV-ны әйләндерергә телисезме?"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Сез хәзер яңарту (% s) урнаштырырга телисезме?"
+msgstr "Сез хәзер яңарту (%s) урнаштырырга телисезме?"
 
 msgid "Download Failed!!!"
 msgstr "Йөкләү уңышсыз !!!"
@@ -89,10 +89,10 @@ msgid "Enter pin code"
 msgstr "Пин-код кертегез"
 
 msgid "Error checking developer version: %s"
-msgstr "Төзүче версиясен тикшерүдә хата:% s"
+msgstr "Төзүче версиясен тикшерүдә хата:%s"
 
 msgid "Error checking version: %s"
-msgstr "Версияне тикшерүдә хата:% s"
+msgstr "Версияне тикшерүдә хата:%s"
 
 msgid "Exit"
 msgstr "Чык"
@@ -110,7 +110,7 @@ msgid "Folder Cache for Thumbpics:"
 msgstr "Тумбика өчен папка кэшы:"
 
 msgid "Folder path %s"
-msgstr "Папка юлы% s"
+msgstr "Папка юлы%s"
 
 msgid "Folder path containing the .m3u files"
 msgstr ".M3u файллары булган папка юлы"
@@ -170,7 +170,7 @@ msgid "Select the Bouquet and press OK to add"
 msgstr "Букетны сайлагыз һәм өстәү өчен ОК басыгыз"
 
 msgid "Service Reference used %s"
-msgstr "Хезмәт күрсәтү% s кулланылган"
+msgstr "Хезмәт күрсәтү%s кулланылган"
 
 msgid "ServiceMp3(4097)"
 msgstr "ServiceMp3 (4097)"

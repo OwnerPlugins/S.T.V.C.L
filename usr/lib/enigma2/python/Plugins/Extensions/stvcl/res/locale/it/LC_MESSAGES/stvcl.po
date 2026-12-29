@@ -47,7 +47,7 @@ msgstr "Percorso cartella %s"
 
 #: mainx.py:355
 msgid "Exit"
-msgstr "Uscire"
+msgstr "Esci"
 
 #: mainx.py:357
 msgid "Update"

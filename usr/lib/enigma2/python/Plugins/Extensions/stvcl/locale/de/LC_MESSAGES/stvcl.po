@@ -96,7 +96,7 @@ msgid "Error checking version: %s"
 msgstr "Fehler beim Überprüfen der Version: %s"
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "Exteplayer3(5002)"
 msgstr ""

@@ -226,3 +226,57 @@ msgstr "eServiceUri(8193)"
 
 msgid "stvcl Config"
 msgstr "stvcl Config"
+
+msgid "..:: TiVuStream List V. %s  by Lululla ::.."
+msgstr "..:: TiVuStream List V. %s  by Lululla ::.."
+
+msgid "Player"
+msgstr "Player"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Converting %s"
+msgstr "Converting %s"
+
+msgid "TiVuStream M3U:"
+msgstr "TiVuStream M3U:"
+
+msgid "Play"
+msgstr "Play"
+
+msgid "N."
+msgstr "N."
+
+msgid "TiVuStream Config"
+msgstr "TiVuStream Config"
+
+msgid "Server:"
+msgstr "Server:"
+
+msgid "Update Plugin to Version %s ?"
+msgstr "Update Plugin to Version %s ?"
+
+msgid "Question"
+msgstr "Question"
+
+msgid "Information"
+msgstr "Information"
+
+msgid "Warning"
+msgstr "Warning"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "No"
+msgstr "No"
+
+msgid "\n\n\nCheck Connection wait please..."
+msgstr "\n\n\nCheck Connection wait please..."
+
+msgid "\n\nServer Off !"
+msgstr "\n\nServer Off !"
