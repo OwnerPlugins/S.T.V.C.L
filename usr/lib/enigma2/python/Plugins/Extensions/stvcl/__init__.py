@@ -7,7 +7,7 @@ import gettext
 import os
 from os import environ as os_environ
 PluginLanguageDomain = 'stvcl'
-PluginLanguagePath = 'Extensions/stvcl/res/locale'
+PluginLanguagePath = 'Extensions/stvcl/locale'
 __version__ = "1.4"
 
 

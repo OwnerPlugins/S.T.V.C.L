@@ -24,7 +24,7 @@ msgid "All cache fold are empty!"
 msgstr "Alle cachevouwen zijn leeg!"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Check in your Config Plugin - Path Movie"
 msgstr "Controleer uw Config Plugin - Path Movie"
@@ -96,7 +96,7 @@ msgid "Error checking version: %s"
 msgstr "Fout bij het controleren van versie: %s"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
@@ -159,10 +159,10 @@ msgid "Remove all S.T.V.C.L. Favorite Bouquet ?"
 msgstr "Verwijder alle S.T.V.C.L. Favoriete boeket?"
 
 msgid "Save"
-msgstr "Redden"
+msgstr "Opslaan"
 
 msgid "Search"
-msgstr "Zoekopdracht"
+msgstr "Zoeken"
 
 msgid "Select"
 msgstr "Selecteer"

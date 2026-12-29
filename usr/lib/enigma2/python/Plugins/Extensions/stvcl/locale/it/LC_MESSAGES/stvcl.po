@@ -18,34 +18,34 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Add Stream IPTV"
-msgstr "Aggiungi streaming IPTV"
+msgstr "Aggiungi Stream IPTV"
 
 msgid "All cache fold are empty!"
-msgstr "Tutte le cartelle della cache sono vuote!"
+msgstr "Tutte la cache è vuota!!"
 
 msgid "Back"
 msgstr "Indietro"
 
 msgid "Check in your Config Plugin - Path Movie"
-msgstr "Controlla il tuo plugin di configurazione - Path Movie"
+msgstr "Controlla nel Menu di configurazione - Path Movie"
 
 msgid "Check out the favorites list ..."
-msgstr "Controlla l'elenco dei preferiti..."
+msgstr "Dai un'occhiata all'elenco dei preferiti ..."
 
 msgid "Choose Directory"
-msgstr "Scegli Rubrica"
+msgstr "Scegli Cartella"
 
 msgid "Choose Directory:"
-msgstr "Scegli Directory:"
+msgstr "Scegli Cartella:"
 
 msgid "Configure Service Player Reference"
-msgstr "Configurare il riferimento del Service Player"
+msgstr "Configura i Service  Reference per il Player"
 
 msgid "Configure position folder for temporary Thumbpics"
-msgstr "Configura la cartella di posizione per le miniature temporanee"
+msgstr "Configura la cartella di posizione per Thumbpics temporanei"
 
 msgid "Configure position of the bouquets of the converted lists"
-msgstr "Configura la posizione dei mazzi delle liste convertite"
+msgstr "Configura la posizione dei Bouquet delle liste convertite"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "Congratulazioni! Hai già l'ultima versione..."
@@ -63,7 +63,7 @@ msgid "DOWNLOAD VIDEO?"
 msgstr "SCARICARE VIDEO?"
 
 msgid "Do you want to Convert Bouquet GSTREAMER?"
-msgstr "Vuoi Convertire Bouquet GSTREAMER?"
+msgstr "Vuoi convertire Bouquet GSTREAMER?"
 
 msgid "Do you want to Convert Bouquet IPTV?"
 msgstr "Vuoi convertire Bouquet IPTV?"
@@ -75,16 +75,16 @@ msgid "Download Failed!!!"
 msgstr "Download non riuscito!!!"
 
 msgid "Download thumpics in Player M3U (is very Slow)?"
-msgstr "Scaricare Thumpics nel Player M3U (è molto lento)?"
+msgstr "Scarica Poster nel PlayerM3U (molto lento)?"
 
 msgid "Download thumpics?"
-msgstr "Scarica Thumpics?"
+msgstr "Scarica Poster?"
 
 msgid "Empty Pic Cache"
-msgstr "Svuota la cache delle foto"
+msgstr "Svuota la cache Poster"
 
 msgid "Enter Name"
-msgstr "Inserisci il nome"
+msgstr "Inserire Nome"
 
 msgid "Enter pin code"
 msgstr "Inserisci il codice PIN"
@@ -96,22 +96,22 @@ msgid "Error checking version: %s"
 msgstr "Errore durante il controllo della versione: %s"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
 
 msgid "Filter M3U link regex type"
-msgstr "Filtra il tipo di regex del collegamento M3U"
+msgstr "Filtro Ricerca Link M3U in regex"
 
 msgid "Filter this category..."
 msgstr "Filtra questa categoria..."
 
 msgid "Folder Cache for Thumbpics:"
-msgstr "Cache delle cartelle per le miniature:"
+msgstr "Cache delle cartelle per Thumbpics:"
 
 msgid "Folder path %s"
-msgstr "Percorso della cartella %s"
+msgstr "Percorso cartella %s"
 
 msgid "Folder path containing the .m3u files"
 msgstr "Percorso della cartella contenente i file .m3u"
@@ -120,7 +120,7 @@ msgid "Gstreamer(5001)"
 msgstr ""
 
 msgid "Hardware(1)"
-msgstr "Ferramenta(1)"
+msgstr "Hardware(1)"
 
 msgid "HasBahCa Favorites List have been removed"
 msgstr "L'elenco dei preferiti di HasBahCa è stato rimosso"
@@ -135,22 +135,22 @@ msgid "Link in Main Menu:"
 msgstr "Collegamento nel menu principale:"
 
 msgid "M3u list folder not detected!"
-msgstr "Cartella elenco M3u non rilevata!"
+msgstr "Cartella dell'elenco M3u non rilevata!"
 
 msgid "Ok"
 msgstr "OK"
 
 msgid "Only VOD Movie allowed or not .ext Filtered!!!"
-msgstr "Sono ammessi solo film VOD o non filtrati .ext!!!"
+msgstr "Solo film VOD consentito o nessun Filtro!!!"
 
 msgid "Player folder List <.m3u>:"
 msgstr "Elenco cartelle del lettore <.m3u>:"
 
 msgid "Please enter the parental control pin code"
-msgstr "Inserisci il codice PIN del controllo parentale"
+msgstr "Inserisci il codice PIN del controllo genitori"
 
 msgid "Really close without saving the settings?"
-msgstr "Chiudere davvero senza salvare le impostazioni?"
+msgstr "Uscire senza salvare le impostazioni?"
 
 msgid "Remove"
 msgstr "Rimuovere"
@@ -162,16 +162,16 @@ msgid "Save"
 msgstr "Salva"
 
 msgid "Search"
-msgstr "Ricerca"
+msgstr "Cerca"
 
 msgid "Select"
-msgstr "Selezionare"
+msgstr "Seleziona"
 
 msgid "Select the Bouquet and press OK to add"
 msgstr "Selezionare il bouquet e premere OK per aggiungere"
 
 msgid "Service Reference used %s"
-msgstr "Riferimento del servizio utilizzato %s"
+msgstr "Service Reference utilizzato %s"
 
 msgid "ServiceMp3(4097)"
 msgstr "ServizioMp3(4097)"
@@ -180,31 +180,31 @@ msgid "Services Player Reference type"
 msgstr "Tipo di riferimento del lettore di servizi"
 
 msgid "Set On for line link m3u full"
-msgstr "Impostare su On per il collegamento della linea m3u pieno"
+msgstr "'On' per Link m3u full"
 
 msgid "Settings saved correctly!"
 msgstr "Impostazioni salvate correttamente!"
 
 msgid "Show Plugin in Extensions Menu"
-msgstr "Mostra plugin nel menu Estensioni"
+msgstr "Mostra Plugin in Menu Estensioni"
 
 msgid "Show Plugin in Main Menu"
-msgstr "Mostra plugin nel menu principale"
+msgstr "Mostra Plugin in Menu Estensioni"
 
 msgid "Show Thumbpics ? Enigma restart required"
-msgstr "Mostra miniature? È necessario il riavvio di Enigma"
+msgstr "Mostra miniature ? Necessario il riavvio di Enigma"
 
 msgid "Show thumpics?"
 msgstr "Mostra thumpics?"
 
 msgid "Shuffle Favorite List in Progress"
-msgstr "Riproduzione casuale dell'elenco dei preferiti in corso"
+msgstr "Riordino Liste favorite in corso"
 
 msgid "Streamlink(5002)"
 msgstr ""
 
 msgid "The pin code you entered is wrong."
-msgstr "Il codice PIN inserito è sbagliato."
+msgstr "Il codice PIN che hai inserito è sbagliato."
 
 msgid "Update"
 msgstr "Aggiornamento"
@@ -216,13 +216,16 @@ msgid "Upgrading..."
 msgstr "Aggiornamento..."
 
 msgid "Wait please ..."
-msgstr "Aspetta, per favore..."
+msgstr "Attendere prego ..."
 
 msgid "You are already downloading!!!"
-msgstr "Stai già scaricando!!!"
+msgstr "Stai già scaricando !!!"
 
 msgid "eServiceUri(8193)"
 msgstr ""
 
 msgid "stvcl Config"
-msgstr "stvcl Configurazione"
+msgstr "Configurazione Stvcl"
+
+msgid "IPTV bouquets location "
+msgstr "Posizione dei bouquet IPTV "

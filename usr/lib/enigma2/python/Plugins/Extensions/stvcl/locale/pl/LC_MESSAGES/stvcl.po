@@ -24,7 +24,7 @@ msgid "All cache fold are empty!"
 msgstr "Wszystkie zagięcia pamięci podręcznej są puste!"
 
 msgid "Back"
-msgstr "Z powrotem"
+msgstr "Wstecz"
 
 msgid "Check in your Config Plugin - Path Movie"
 msgstr "Sprawdź swoją wtyczkę konfiguracyjną - Path Movie"
@@ -96,7 +96,7 @@ msgid "Error checking version: %s"
 msgstr "Błąd podczas sprawdzania wersji: %s"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
@@ -159,7 +159,7 @@ msgid "Remove all S.T.V.C.L. Favorite Bouquet ?"
 msgstr "Usuń wszystkie S.T.V.C.L. Ulubiony bukiet?"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Search"
 msgstr "Szukaj"

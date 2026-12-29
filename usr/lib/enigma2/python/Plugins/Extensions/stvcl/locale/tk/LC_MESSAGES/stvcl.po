@@ -68,7 +68,7 @@ msgid "Do you want to Convert Bouquet IPTV?"
 msgstr "Buket IPTV-ni öwürmek isleýärsiňizmi?"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Indi täzelenme (% s) gurmak isleýärsiňizmi?"
+msgstr "Indi täzelenme (%s) gurmak isleýärsiňizmi?"
 
 msgid "Download Failed!!!"
 msgstr "Downloadüklemek şowsuz !!!"
@@ -89,10 +89,10 @@ msgid "Enter pin code"
 msgstr "Pin kod giriziň"
 
 msgid "Error checking developer version: %s"
-msgstr "Öndürijiniň wersiýasyny barlamakda säwlik:% s"
+msgstr "Öndürijiniň wersiýasyny barlamakda säwlik:%s"
 
 msgid "Error checking version: %s"
-msgstr "Wersiýany barlamakda säwlik:% s"
+msgstr "Wersiýany barlamakda säwlik:%s"
 
 msgid "Exit"
 msgstr "Çyk"
@@ -110,7 +110,7 @@ msgid "Folder Cache for Thumbpics:"
 msgstr "Thumbpics üçin bukjanyň keşi:"
 
 msgid "Folder path %s"
-msgstr "Papka ýoly% s"
+msgstr "Papka ýoly%s"
 
 msgid "Folder path containing the .m3u files"
 msgstr ".M3u faýllaryny öz içine alýan bukja ýoly"
@@ -170,7 +170,7 @@ msgid "Select the Bouquet and press OK to add"
 msgstr "Buket saýlaň we goşmak üçin OK basyň"
 
 msgid "Service Reference used %s"
-msgstr "Hyzmat salgylanmasy% s ulanyldy"
+msgstr "Hyzmat salgylanmasy%s ulanyldy"
 
 msgid "ServiceMp3(4097)"
 msgstr "ServiceMp3 (4097)"
